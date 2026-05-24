@@ -3,7 +3,7 @@ import java.awt.*;
 
 public class Main {
     public static void main(String[] args) {
-        //
+        // Ensure GUI creation is done on the Event Dispatch Thread
         SwingUtilities.invokeLater(() -> {
             JFrame frame = new JFrame("坦克大战");
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
